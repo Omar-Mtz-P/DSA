@@ -1,0 +1,3 @@
+# Omitir archivos.
+*.o
+*.out
